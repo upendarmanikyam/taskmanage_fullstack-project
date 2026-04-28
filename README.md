@@ -1,34 +1,45 @@
 # Task Manager Application
 
 ## Overview
-A backend application for managing tasks, supporting create, update, delete, and retrieval operations through REST APIs.
+A full-stack application for managing tasks, allowing users to create, update, delete, and view tasks through a simple user interface connected to backend APIs.
 
 ---
 
 ## Features
 - Create, update, and delete tasks
-- Retrieve task list
-- Input validation for requests
-- Structured API responses with proper HTTP status codes
+- View task list
+- REST API integration between frontend and backend
+- Input validation and structured responses
 - Centralized exception handling
 
 ---
 
 ## Tech Stack
+
+**Backend**
 - Java
 - Spring Boot
 - Hibernate (JPA)
-- MySQL
 - REST APIs
+
+**Frontend**
+- HTML
+- CSS
+- JavaScript
+
+**Database**
+- MySQL
 
 ---
 
 ## Architecture
-Follows layered structure:
+The application follows a layered backend structure:
 
 Controller → handles API requests  
 Service → contains business logic  
 Repository → manages database operations  
+
+Frontend communicates with backend using HTTP requests.
 
 ---
 
@@ -42,16 +53,14 @@ Repository → manages database operations
 
 ## How to Run
 
-### Prerequisites
-- Java 17+
-- Maven
-- MySQL
-
-### Steps
+### Backend
 
 mvn clean install
 mvn spring-boot:run
 
+
+### Frontend
+Open the HTML file in browser or run using local server.
 
 ---
 
